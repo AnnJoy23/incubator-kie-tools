@@ -22,7 +22,7 @@ overrides:
   # CVE-2026-84375: merge-key resource limit bypass causes prolonged CPU consumption on untrusted YAML
   # Overriding transitive dependency until all parents update to patched js-yaml versions
   "js-yaml@^3": "^3.15.2"
-  "js-yaml@^4": "^4.3.2"
+  "js-yaml@^4": "^5.0.0"
   "minimatch@^3": "3.1.5"
   "minimatch@^9": "9.0.8"
   "minimatch@^10": "10.2.1"
